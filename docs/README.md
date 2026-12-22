@@ -28,7 +28,8 @@
 ```python
 >>> from circle import area
 >>> area(5)
-78.53981633974483```
+78.53981633974483
+```
 
 #### `perimeter(r)'
 
@@ -38,7 +39,8 @@
 ```python
 >>> from circle import perimeter
 >>> perimeter(5)
-31.41592653589793```
+31.41592653589793
+```
 
 ### square.py
 
@@ -50,7 +52,8 @@
 ```python
 >>> from square import area
 >>> area(5)
-25.0```
+25.0
+```
 
 #### `perimeter(a)`
 
@@ -60,7 +63,8 @@
 ```python
 >>> from square import perimeter
 >>> perimeter(5)
-20.0```
+20.0
+```
 
 ### rectangle.py
 
@@ -72,7 +76,8 @@
 ```python
 >>> from rectangle import area
 >>> area(5, 9)
-45.0```
+45.0
+```
 
 #### `perimeter(a, b)`
 
@@ -82,7 +87,8 @@
 ```python
 >>> from rectangle import perimeter
 >>> perimeter(5, 9)
-28.0```
+28.0
+```
 
 ### triangle.py
 
@@ -94,7 +100,8 @@
 ```python
 >>> from triangle import area
 >>> area(5, 8)
-20.0```
+20.0
+```
 
 #### `perimeter(a, b, c)`
 
@@ -104,10 +111,14 @@
 ```python
 >>> from triangle import perimeter
 >>> perimeter(5, 9, 7)
-21.0```
+21.0
+```
 
 ##История изменения проекта
-
+- 9aea9d2 "README update"
+- c5eeab0 "Tests has been added"
+- 22965f1 "Documentation has been added"
+- ce30209 "Fix first file"
 - 1fbda4d "Add new .py file" - добавление файла rectangle.py
 - ce30209 "Fix first file" - Исправление ошибки в файле rectangle.py и добаление нового файла triangle.py 
 
